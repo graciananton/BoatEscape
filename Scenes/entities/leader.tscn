@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b5kh2k3bdgd3p"]
+
+[ext_resource type="Script" path="res://Scripts/game/leader.gd" id="1_leader"]
+[ext_resource type="Script" path="res://Scripts/game_camera.gd" id="2_camera"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_leader"]
+size = Vector2(30.000002, 55.000015)
+
+[node name="Leader" type="CharacterBody2D" unique_id=96062872]
+z_index = 4
+scale = Vector2(0.3, 0.3)
+script = ExtResource("1_leader")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1984468851]
+position = Vector2(0, 74)
+scale = Vector2(0.9999997, 0.9999997)
+shape = SubResource("RectangleShape2D_leader")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1610974065]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=198583737]
+position_smoothing_enabled = true
+position_smoothing_speed = 4.0
+script = ExtResource("2_camera")

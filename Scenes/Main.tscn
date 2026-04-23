@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cl3x607upvmha"]
+
+[ext_resource type="PackedScene" uid="uid://cc17fktlkui54" path="res://Scenes/Enemy.tscn" id="1_kln2b"]
+[ext_resource type="PackedScene" uid="uid://1dywthjxtijv" path="res://Scenes/Map.tscn" id="2_rgh2o"]
+[ext_resource type="PackedScene" uid="uid://dw2n2jjgtwdc1" path="res://Scenes/Spawner.tscn" id="3_pbw6q"]
+
+[node name="Main" type="Node2D" unique_id=991831923]
+
+[node name="Map" parent="." unique_id=2072797372 instance=ExtResource("2_rgh2o")]
+
+[node name="Enemy" parent="." unique_id=144931049 instance=ExtResource("1_kln2b")]
+
+[node name="Spawner" parent="." unique_id=375030619 instance=ExtResource("3_pbw6q")]

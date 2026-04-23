@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://xni518wd37bc"]
+
+[ext_resource type="Script" uid="uid://ciuho3gsbnomx" path="res://Scripts/audio_controller.gd" id="1_87mnv"]
+[ext_resource type="AudioStream" uid="uid://drgx6xmtuisa0" path="res://Assets/Audio/Player/walk.ogg" id="2_le7vc"]
+[ext_resource type="AudioStream" uid="uid://cp4hl0s4jeqrm" path="res://Assets/Audio/Player/jumping.ogg" id="3_i31bd"]
+[ext_resource type="AudioStream" uid="uid://y68w4evcpmob" path="res://Assets/Audio/Player/shift.ogg" id="4_jqw5m"]
+[ext_resource type="AudioStream" uid="uid://bdusncsrjeard" path="res://Assets/Audio/Player/coins.ogg" id="5_6c31v"]
+[ext_resource type="AudioStream" uid="uid://bfmuj6m21mmj8" path="res://Assets/Audio/Player/pause.ogg" id="6_7pq5r"]
+[ext_resource type="AudioStream" uid="uid://cslb85mchyg32" path="res://Assets/Audio/Player/dying.ogg" id="7_a3818"]
+[ext_resource type="AudioStream" uid="uid://ccx3x61sp48om" path="res://Assets/Audio/Player/health.ogg" id="8_n137f"]
+
+[node name="AudioController" type="Node2D" unique_id=1688794631]
+script = ExtResource("1_87mnv")
+
+[node name="Jump" type="AudioStreamPlayer" parent="." unique_id=1807911097]
+stream = ExtResource("3_i31bd")
+
+[node name="Walk" type="AudioStreamPlayer" parent="." unique_id=957834374]
+stream = ExtResource("2_le7vc")
+
+[node name="Shift" type="AudioStreamPlayer" parent="." unique_id=1346394723]
+stream = ExtResource("4_jqw5m")
+
+[node name="Coins" type="AudioStreamPlayer" parent="." unique_id=922416644]
+stream = ExtResource("5_6c31v")
+volume_db = 5.0
+
+[node name="EnemyHurt" type="AudioStreamPlayer" parent="." unique_id=332640015]
+stream = ExtResource("6_7pq5r")
+volume_db = -4.0
+pitch_scale = 1.2
+
+[node name="Dying" type="AudioStreamPlayer" parent="." unique_id=168993445]
+stream = ExtResource("7_a3818")
+
+[node name="Health" type="AudioStreamPlayer" parent="." unique_id=1976018357]
+stream = ExtResource("8_n137f")

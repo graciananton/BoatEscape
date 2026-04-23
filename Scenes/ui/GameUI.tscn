@@ -1,0 +1,395 @@
+[gd_scene format=3 uid="uid://dcmjukvtsqyk5"]
+
+[ext_resource type="Script" uid="uid://dno1cfpxivb0p" path="res://Scripts/game_ui.gd" id="1_kr4f3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ghdfr"]
+bg_color = Color(0.7678967, 0.086384706, 0.08965347, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_te301"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="UI" type="CanvasLayer" unique_id=1312615049]
+script = ExtResource("1_kr4f3")
+
+[node name="HUD" type="MarginContainer" parent="." unique_id=1444947259]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 240.0
+offset_bottom = 120.0
+
+[node name="Stats" type="VBoxContainer" parent="HUD" unique_id=1462375794]
+layout_mode = 2
+
+[node name="HealthBar" type="ProgressBar" parent="HUD/Stats" unique_id=1280117058]
+custom_minimum_size = Vector2(250, 30)
+layout_mode = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_ghdfr")
+max_value = 200.0
+show_percentage = false
+
+[node name="HealthLabel" type="Label" parent="HUD/Stats/HealthBar" unique_id=519207123]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 22
+text = "200/200"
+horizontal_alignment = 1
+
+[node name="CoinsLabel" type="Label" parent="HUD/Stats" unique_id=1163937775]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 22
+text = "Coins: 0 / 32"
+
+[node name="ExperienceBar" type="ProgressBar" parent="HUD/Stats" unique_id=668779960]
+custom_minimum_size = Vector2(250, 30)
+layout_mode = 2
+theme_override_styles/fill = SubResource("StyleBoxFlat_te301")
+max_value = 20.0
+show_percentage = false
+
+[node name="ExperienceLabel" type="Label" parent="HUD/Stats/ExperienceBar" unique_id=913198531]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 22
+text = " Level 1: 0 / 10"
+
+[node name="Heals" type="Label" parent="HUD/Stats" unique_id=1421136269]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 22
+text = " Heals: 5/5"
+
+[node name="MessageLabel" type="Label" parent="." unique_id=313763108]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -220.0
+offset_top = 24.0
+offset_right = 220.0
+offset_bottom = 60.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+
+[node name="StartMenu" type="Panel" parent="." unique_id=957312986]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -158.0
+offset_top = -165.0
+offset_right = 162.0
+offset_bottom = 201.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="StartMenu" unique_id=45976883]
+layout_mode = 0
+offset_left = 71.0
+offset_top = -1.0
+offset_right = 247.0
+offset_bottom = 33.0
+theme_override_font_sizes/font_size = 24
+text = "Boat Escape"
+horizontal_alignment = 1
+
+[node name="HintLabel" type="Label" parent="StartMenu" unique_id=2044576955]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 35.0
+offset_right = 297.0
+offset_bottom = 188.0
+text = "You are stuck on a monster infested island! Venture into the dark caves to find chests and collect coins & experience. Use those rewards to unlock the escape boat!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="MenuButtons" type="VBoxContainer" parent="StartMenu" unique_id=1726030628]
+layout_mode = 0
+offset_left = 49.0
+offset_top = 192.0
+offset_right = 274.0
+offset_bottom = 355.0
+theme_override_constants/separation = 10
+
+[node name="PlayButton" type="Button" parent="StartMenu/MenuButtons" unique_id=729303943]
+layout_mode = 2
+text = "Play"
+
+[node name="ControlsButton" type="Button" parent="StartMenu/MenuButtons" unique_id=1896140584]
+layout_mode = 2
+text = "Controls"
+
+[node name="CreditsButton" type="Button" parent="StartMenu/MenuButtons" unique_id=1354175236]
+layout_mode = 2
+text = "Credits"
+
+[node name="QuitButton" type="Button" parent="StartMenu/MenuButtons" unique_id=880862909]
+layout_mode = 2
+text = "Quit"
+
+[node name="PauseMenu" type="Panel" parent="." unique_id=412717881]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -140.0
+offset_top = -120.0
+offset_right = 140.0
+offset_bottom = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="PauseMenu" unique_id=1879838435]
+layout_mode = 0
+offset_left = 82.0
+offset_top = 24.0
+offset_right = 198.0
+offset_bottom = 54.0
+theme_override_font_sizes/font_size = 24
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="MenuButtons" type="VBoxContainer" parent="PauseMenu" unique_id=666900121]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 76.0
+offset_right = 236.0
+offset_bottom = 196.0
+theme_override_constants/separation = 10
+
+[node name="ResumeButton" type="Button" parent="PauseMenu/MenuButtons" unique_id=1123882179]
+layout_mode = 2
+text = "Resume"
+
+[node name="ControlsButton" type="Button" parent="PauseMenu/MenuButtons" unique_id=1685159753]
+layout_mode = 2
+text = "Controls"
+
+[node name="RestartButton" type="Button" parent="PauseMenu/MenuButtons" unique_id=289033235]
+layout_mode = 2
+text = "Restart"
+
+[node name="QuitButton" type="Button" parent="PauseMenu/MenuButtons" unique_id=1733131137]
+layout_mode = 2
+text = "Quit"
+
+[node name="ControlsMenu" type="Panel" parent="." unique_id=656957630]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = -173.0
+offset_right = 180.0
+offset_bottom = 130.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="ControlsMenu" unique_id=1216240216]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 20.0
+offset_right = 248.0
+offset_bottom = 50.0
+theme_override_font_sizes/font_size = 24
+text = "Controls"
+horizontal_alignment = 1
+
+[node name="ControlsLabel" type="Label" parent="ControlsMenu" unique_id=1272003238]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 66.0
+offset_right = 332.0
+offset_bottom = 176.0
+text = "Move: A / D or Left / Right
+Jump: Space
+Attack: Left Click
+Phase: Left Shift
+Heal: Enter (must be done within 	
+          green healing area)
+Pause: Esc"
+vertical_alignment = 1
+
+[node name="BackButton" type="Button" parent="ControlsMenu" unique_id=1327032148]
+layout_mode = 0
+offset_left = 140.0
+offset_top = 255.0
+offset_right = 220.0
+offset_bottom = 286.0
+text = "Back"
+
+[node name="CreditsMenu" type="Panel" parent="." unique_id=1992221028]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -170.0
+offset_top = -140.0
+offset_right = 170.0
+offset_bottom = 140.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="CreditsMenu" unique_id=1467064508]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 22.0
+offset_right = 228.0
+offset_bottom = 56.0
+theme_override_font_sizes/font_size = 24
+text = "Credits"
+horizontal_alignment = 1
+
+[node name="CreditsText" type="RichTextLabel" parent="CreditsMenu" unique_id=500781613]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 64.0
+offset_right = 322.0
+offset_bottom = 224.0
+bbcode_enabled = true
+text = "[url=https://srblackrave.itch.io/2d-pixel-art-semi-realistic-clouds]Cloud Sprites[/url]
+[url=https://pixabay.com/]Sound Effects[/url]
+[url=https://kauzz.itch.io/kpf]Valley Forest[/url]
+[url=https://aamatniekss.itch.io/fantasy-knight-free-pixelart-animated-character]Knights[/url]
+[url=https://draconimous.itch.io/cavern-set]Cave Set[/url]
+[url=https://phewcumber.itch.io/skeleton-pack]Skeleton Packet[/url]
+[url=https://craftpix.net/freebies/free-fishing-game-assets-pixel-art-pack/?num=2&count=25&sq=boat&pos=1]Fishing Boat[/url]"
+
+[node name="BackButton" type="Button" parent="CreditsMenu" unique_id=691527852]
+layout_mode = 0
+offset_left = 130.0
+offset_top = 236.0
+offset_right = 210.0
+offset_bottom = 267.0
+text = "Back"
+
+[node name="DeathMenu" type="Panel" parent="." unique_id=1255506696]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -110.0
+offset_right = 160.0
+offset_bottom = 110.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="DeathMenu" unique_id=122005784]
+layout_mode = 0
+offset_left = 92.0
+offset_top = 24.0
+offset_right = 228.0
+offset_bottom = 54.0
+theme_override_font_sizes/font_size = 24
+text = "You Died"
+horizontal_alignment = 1
+
+[node name="ReasonLabel" type="Label" parent="DeathMenu" unique_id=148216874]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 70.0
+offset_right = 296.0
+offset_bottom = 104.0
+text = "You ran out of health."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuButtons" type="VBoxContainer" parent="DeathMenu" unique_id=1171662590]
+layout_mode = 0
+offset_left = 52.0
+offset_top = 126.0
+offset_right = 268.0
+offset_bottom = 198.0
+theme_override_constants/separation = 10
+
+[node name="PlayAgainButton" type="Button" parent="DeathMenu/MenuButtons" unique_id=421693889]
+layout_mode = 2
+text = "Play Again"
+
+[node name="QuitButton" type="Button" parent="DeathMenu/MenuButtons" unique_id=278295363]
+layout_mode = 2
+text = "Quit"
+
+[node name="EndMenu" type="Panel" parent="." unique_id=360493633]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -160.0
+offset_top = -110.0
+offset_right = 160.0
+offset_bottom = 140.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="EndMenu" unique_id=72257261]
+layout_mode = 0
+offset_left = 68.0
+offset_top = 9.0
+offset_right = 252.0
+offset_bottom = 43.0
+theme_override_font_sizes/font_size = 24
+text = "You Escaped!"
+horizontal_alignment = 1
+
+[node name="SummaryLabel" type="Label" parent="EndMenu" unique_id=1207071486]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 49.0
+offset_right = 296.0
+offset_bottom = 150.0
+text = "You have fled from the dangerous island! Congratulations! We hope you remain safe on your journey home..."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="MenuButtons" type="VBoxContainer" parent="EndMenu" unique_id=1191497096]
+layout_mode = 0
+offset_left = 52.0
+offset_top = 159.0
+offset_right = 268.0
+offset_bottom = 231.0
+theme_override_constants/separation = 10
+
+[node name="PlayAgainButton" type="Button" parent="EndMenu/MenuButtons" unique_id=402928770]
+layout_mode = 2
+text = "Play Again"
+
+[node name="QuitButton" type="Button" parent="EndMenu/MenuButtons" unique_id=2109520851]
+layout_mode = 2
+text = "Quit"

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cc17fktlkui54"]
+
+[ext_resource type="Texture2D" uid="uid://dmqdbb4g6jryo" path="res://Assets/Characters/mob.png" id="1_m1htj"]
+[ext_resource type="Script" uid="uid://dqtgvpcwiwhh3" path="res://Scripts/enemy.gd" id="2_wovta"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wovta"]
+
+[node name="Enemy" type="Node2D" unique_id=144931049]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=743687529]
+script = ExtResource("2_wovta")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=411769214]
+position = Vector2(40, 222)
+texture = ExtResource("1_m1htj")
+script = ExtResource("2_wovta")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=799955925]
+shape = SubResource("RectangleShape2D_wovta")
